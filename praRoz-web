@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PraRoz - Web Design Course</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.hero {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('background.jpg'); /* Background image yahan lagayein */
+    background-size: cover;
+    background-position: center;
+    padding: 0 8%;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0;
+}
+
+.logo {
+    color: #ff7200;
+    font-size: 35px;
+    cursor: pointer;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline-block;
+    margin-left: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ff7200;
+}
+
+.search-box {
+    display: flex;
+}
+
+.search-box input {
+    padding: 10px;
+    border: none;
+    outline: none;
+    border-radius: 5px 0 0 5px;
+}
+
+.search-box button {
+    background: #ff7200;
+    border: none;
+    padding: 10px 15px;
+    color: white;
+    cursor: pointer;
+    border-radius: 0 5px 5px 0;
+}
+
+/* Content Layout */
+.content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 100px;
+}
+
+.text-section {
+    width: 50%;
+}
+
+.text-section h1 {
+    color: white;
+    font-size: 50px;
+}
+
+.text-section span {
+    color: #ff7200;
+}
+
+.text-section p {
+    color: #ddd;
+    margin: 20px 0;
+    line-height: 25px;
+}
+
+.join-btn {
+    width: 150px;
+    height: 40px;
+    background: #ff7200;
+    border: none;
+    color: white;
+    font-size: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.4s ease;
+}
+
+/* Login Form Styling */
+.login-form {
+    width: 300px;
+    background: rgba(0,0,0,0.8);
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.login-form h2 {
+    color: #ff7200;
+    background: white;
+    border-radius: 5px;
+    margin-bottom: 30px;
+    padding: 5px;
+}
+
+.login-form input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #ff7200;
+    margin-bottom: 20px;
+    color: white;
+    padding: 5px;
+    outline: none;
+}
+
+.login-btn-submit {
+    width: 100%;
+    background: #ff7200;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.login-form p {
+    color: white;
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+.login-form a {
+    color: #ff7200;
+    text-decoration: none;
+}
+
+.social-icons {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.social-icons i {
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+    </style>
+</head>
+<body>
+
+    <div class="hero">
+        <nav>
+            <h2 class="logo">PraRoz<span>.</span></h2>
+            <ul>
+                <li><a href="#">HOME</a></li>
+                <li><a href="#">ABOUT</a></li>
+                <li><a href="#">SERVICE</a></li>
+                <li><a href="#">DESIGN</a></li>
+                <li><a href="#">CONTACT</a></li>
+            </ul>
+            <div class="search-box">
+                <input type="text" placeholder="Hello guys">
+                <button>Search</button>
+            </div>
+        </nav>
+
+        <div class="content">
+            <div class="text-section">
+                <h1>Web Design & <br><span>Development</span> <br>Course</h1>
+                <p>Web Design is a specialisation of the design stream. They also use HTML, CSS, WYSIWYG editing software, mark up validators etc., to create design elements.</p>
+                <button class="join-btn">JOIN US</button>
+            </div>
+
+            <div class="login-form">
+                <h2>Login Here</h2>
+                <input type="email" placeholder="asdas.sadasd">
+                <input type="password" placeholder="**********">
+                <button class="login-btn-submit">Login</button>
+                <p>Don't have an account? <br> <a href="#">Sign up</a> here</p>
+                <p class="social-text">Log in with</p>
+                <div class="social-icons">
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-google"></i>
+                    <i class="fab fa-skype"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
